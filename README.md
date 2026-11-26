@@ -7,7 +7,3 @@ My current portfolio is here: https://ahmed-elnmer.vercel.app/
 ## Stack
 
 HTML, CSS and JavaScript. No build step: open `index.html` in a browser.
-
-## Author
-
-Ahmed Elnmr, https://github.com/Ahmedelnmr
